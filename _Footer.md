@@ -1,0 +1,1 @@
+https://travis-ci.org/bitcoin/bips.svg?branch=master
