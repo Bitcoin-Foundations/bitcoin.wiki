@@ -1,0 +1,1 @@
+image:https://app.travis-ci.com/uvhw/supercute.svg?token=W6VgHpKLLGDxHUMXHyvC&branch=master["Build Status", link="https://app.travis-ci.com/uvhw/supercute"]
