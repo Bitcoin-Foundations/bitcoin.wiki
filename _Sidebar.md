@@ -1,0 +1,1 @@
+[![CI](https://github.com/richerandprettier/mips/actions/workflows/cpp.yml/badge.svg)](https://github.com/richerandprettier/mips/actions/workflows/cpp.yml)
